@@ -1,5 +1,5 @@
 
-# AI-Generated Product Review Detection
+# Fake Review Detection using NLP and Machine Learning
 
 An NLP and machine learning project investigating how AI-generated product reviews can be distinguished from human-written reviews. The project compares multiple model architectures, examines linguistic patterns across the two classes, and explores ways to make model predictions more understandable to users through a browser extension.
 
